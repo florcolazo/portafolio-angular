@@ -30,7 +30,7 @@
       "label": "Products synced automatically"
     },
     {
-      "value": "3",
+      "value": "4",
       "label": "Systems in real use"
     },
     {
@@ -175,6 +175,57 @@
         "Campaigns with Meta-approved templates and tracking of sent, failed and skipped messages.",
         "Area notices for outages, a maintenance schedule and contact data quality checks.",
         "Used daily by a team serving 4,000 active customers."
+      ]
+    },
+    {
+      "icon": "shopping-bag",
+      "title": "Acacia Cosmetics",
+      "subtitle": "Natural cosmetics e-commerce · Store and admin panel",
+      "description": "Online store for a natural cosmetics brand: catalog with filters, cart, Mercado Pago or bank transfer checkout, Google sign-in, real-time order tracking and an admin panel for sales, inventory and shipping.",
+      "technologies": [
+        {
+          "icon": "devicon-angular-plain",
+          "name": "Angular"
+        },
+        {
+          "icon": "devicon-typescript-plain",
+          "name": "TypeScript"
+        },
+        {
+          "icon": "devicon-nestjs-original",
+          "name": "NestJS"
+        },
+        {
+          "icon": "devicon-prisma-original",
+          "name": "Prisma"
+        },
+        {
+          "icon": "devicon-postgresql-plain",
+          "name": "PostgreSQL"
+        },
+        {
+          "icon": "devicon-cloudflare-plain",
+          "name": "Cloudflare"
+        }
+      ],
+      "images": [
+        "/projects/acacia-inicio.jpg",
+        "/projects/acacia-tienda.jpg",
+        "/projects/acacia-producto.jpg",
+        "/projects/acacia-admin-dashboard.jpg",
+        "/projects/acacia-admin-productos.jpg",
+        "/projects/acacia-admin-categorias.jpg",
+        "/projects/acacia-admin-ajustes.jpg"
+      ],
+      "url": "https://acaciacosm.com.ar",
+      "status": "In use",
+      "problem": "A natural cosmetics brand sold only through social media and needed its own store with online payments, stock control and order tracking.",
+      "highlights": [
+        "Store with catalog, accent-insensitive search, price and tag filters, and related products.",
+        "Checkout with Mercado Pago (signature-verified webhook) or bank transfer, first-purchase discount and zone-based shipping.",
+        "Real-time order tracking with Server-Sent Events, and stock deducted exactly once when the payment is approved.",
+        "Admin panel: sales dashboard with Google Analytics, inventory with Cloudinary photos, categories and shipping management.",
+        "NestJS + Prisma API with roles, Vitest tests and deployment on Cloudflare Workers, Render and Neon with its own domain."
       ]
     },
     {

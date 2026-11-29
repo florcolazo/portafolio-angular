@@ -30,7 +30,7 @@
       "label": "Productos sincronizados automáticamente"
     },
     {
-      "value": "3",
+      "value": "4",
       "label": "Sistemas en uso real"
     },
     {
@@ -175,6 +175,57 @@
         "Campañas con plantillas aprobadas por Meta y seguimiento de enviados, fallidos y omitidos.",
         "Avisos por zona ante cortes, agenda de mantenimiento y chequeo de calidad de los datos de contactos.",
         "En uso diario por un equipo que atiende a 4.000 clientes activos."
+      ]
+    },
+    {
+      "icon": "shopping-bag",
+      "title": "Acacia Cosmetics",
+      "subtitle": "E-commerce de cosmética natural · Tienda y panel de administración",
+      "description": "Tienda online de una marca de cosmética natural: catálogo con filtros, carrito, checkout con Mercado Pago o transferencia, ingreso con Google, seguimiento de pedidos en tiempo real y panel de administración con ventas, inventario y envíos.",
+      "technologies": [
+        {
+          "icon": "devicon-angular-plain",
+          "name": "Angular"
+        },
+        {
+          "icon": "devicon-typescript-plain",
+          "name": "TypeScript"
+        },
+        {
+          "icon": "devicon-nestjs-original",
+          "name": "NestJS"
+        },
+        {
+          "icon": "devicon-prisma-original",
+          "name": "Prisma"
+        },
+        {
+          "icon": "devicon-postgresql-plain",
+          "name": "PostgreSQL"
+        },
+        {
+          "icon": "devicon-cloudflare-plain",
+          "name": "Cloudflare"
+        }
+      ],
+      "images": [
+        "/projects/acacia-inicio.jpg",
+        "/projects/acacia-tienda.jpg",
+        "/projects/acacia-producto.jpg",
+        "/projects/acacia-admin-dashboard.jpg",
+        "/projects/acacia-admin-productos.jpg",
+        "/projects/acacia-admin-categorias.jpg",
+        "/projects/acacia-admin-ajustes.jpg"
+      ],
+      "url": "https://acaciacosm.com.ar",
+      "status": "En uso",
+      "problem": "Una marca de cosmética natural vendía solo por redes sociales y necesitaba una tienda propia con cobro online, control de stock y seguimiento de pedidos.",
+      "highlights": [
+        "Tienda con catálogo, búsqueda sin distinguir tildes, filtros por precio y etiquetas, y productos relacionados.",
+        "Checkout con Mercado Pago (webhook con firma verificada) o transferencia, descuento de primera compra y envío por zonas.",
+        "Seguimiento del pedido en tiempo real con Server-Sent Events y stock que se descuenta una sola vez al aprobarse el pago.",
+        "Panel de administración: dashboard de ventas con Google Analytics, inventario con fotos en Cloudinary, categorías y gestión de envíos.",
+        "API en NestJS + Prisma con roles, tests con Vitest y deploy en Cloudflare Workers, Render y Neon con dominio propio."
       ]
     },
     {
